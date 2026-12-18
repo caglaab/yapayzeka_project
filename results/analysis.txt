@@ -1,0 +1,93 @@
+== 1) Koşula göre doğruluk ==
+tr_text  18/56  32.1%
+en_text  52/56  92.9%
+image    50/56  89.3%
+image_tr 46/56  82.1%
+
+== 2) Doğru cevabın türüne göre doğruluk ==
+(düz yön = kuzey/güney/doğu/batı; çapraz yön = kuzeydoğu, kuzeybatı, güneydoğu, güneybatı)
+tr_text | düz yön: 4/28 | çapraz yön: 14/28
+en_text | düz yön: 26/28 | çapraz yön: 26/28
+image | düz yön: 22/28 | çapraz yön: 28/28
+image_tr | düz yön: 21/28 | çapraz yön: 25/28
+
+== 3) Hata türleri ==
+tr_text -> {'diğer': 16, 'fazladan bileşen (düz yön yerine çapraz)': 16, 'eksik bileşen (çapraz yön yerine düz)': 6}
+en_text -> {'eksik bileşen (çapraz yön yerine düz)': 2, 'diğer': 1, 'fazladan bileşen (düz yön yerine çapraz)': 1}
+image -> {'fazladan bileşen (düz yön yerine çapraz)': 6}
+image_tr -> {'diğer': 1, 'fazladan bileşen (düz yön yerine çapraz)': 6, 'ters yön': 2, 'eksik bileşen (çapraz yön yerine düz)': 1}
+
+== 4) Aynı sahnede koşulların karşılaştırması ==
+Türkçe metin / İngilizce metin (dil etkisi, metin):
+   ikisi de doğru=18, ikisi de yanlış=4, sadece tr_text doğru=0, sadece en_text doğru=34
+   tam işaret testi p = 1.2e-10 (küçük p: fark şansa bağlı olmayabilir)
+Resim+Türkçe soru / Resim+İngilizce soru (dil etkisi, resim):
+   ikisi de doğru=46, ikisi de yanlış=6, sadece image_tr doğru=0, sadece image doğru=4
+   tam işaret testi p = 0.12 (küçük p: fark şansa bağlı olmayabilir)
+Türkçe metin / Resim+Türkçe soru (sunum biçimi, Türkçe):
+   ikisi de doğru=17, ikisi de yanlış=9, sadece tr_text doğru=1, sadece image_tr doğru=29
+   tam işaret testi p = 5.8e-08 (küçük p: fark şansa bağlı olmayabilir)
+İngilizce metin / Resim+İngilizce soru (sunum biçimi, İngilizce):
+   ikisi de doğru=46, ikisi de yanlış=0, sadece en_text doğru=6, sadece image doğru=4
+   tam işaret testi p = 0.75 (küçük p: fark şansa bağlı olmayabilir)
+Her koşulda yanlış olan sahneler: 0 []
+
+== 5) Yanlış cevaplar (sahne, koşul, doğru, modelin cevabı) ==
+s001 tr_text south -> west | diğer
+s001 image south -> southeast | fazladan bileşen (düz yön yerine çapraz)
+s001 image_tr south -> northwest | diğer
+s002 tr_text south -> southeast | fazladan bileşen (düz yön yerine çapraz)
+s003 tr_text north -> northwest | fazladan bileşen (düz yön yerine çapraz)
+s003 image north -> northwest | fazladan bileşen (düz yön yerine çapraz)
+s003 image_tr north -> northwest | fazladan bileşen (düz yön yerine çapraz)
+s006 tr_text east -> southeast | fazladan bileşen (düz yön yerine çapraz)
+s008 tr_text southeast -> southwest | diğer
+s008 image_tr southeast -> northwest | ters yön
+s009 tr_text south -> southeast | fazladan bileşen (düz yön yerine çapraz)
+s009 image_tr south -> southwest | fazladan bileşen (düz yön yerine çapraz)
+s010 tr_text west -> southwest | fazladan bileşen (düz yön yerine çapraz)
+s012 tr_text south -> southwest | fazladan bileşen (düz yön yerine çapraz)
+s012 image_tr south -> southwest | fazladan bileşen (düz yön yerine çapraz)
+s013 tr_text southwest -> northwest | diğer
+s013 en_text southwest -> west | eksik bileşen (çapraz yön yerine düz)
+s014 tr_text east -> northwest | diğer
+s017 tr_text north -> northwest | fazladan bileşen (düz yön yerine çapraz)
+s019 tr_text east -> northwest | diğer
+s020 image_tr southwest -> west | eksik bileşen (çapraz yön yerine düz)
+s021 tr_text north -> northeast | fazladan bileşen (düz yön yerine çapraz)
+s022 tr_text southeast -> southwest | diğer
+s024 tr_text southeast -> northeast | diğer
+s025 tr_text east -> northeast | fazladan bileşen (düz yön yerine çapraz)
+s025 en_text east -> south | diğer
+s026 tr_text north -> west | diğer
+s026 image_tr north -> northwest | fazladan bileşen (düz yön yerine çapraz)
+s028 tr_text south -> northwest | diğer
+s029 tr_text north -> northeast | fazladan bileşen (düz yön yerine çapraz)
+s030 tr_text east -> northeast | fazladan bileşen (düz yön yerine çapraz)
+s032 tr_text west -> northwest | fazladan bileşen (düz yön yerine çapraz)
+s033 tr_text northwest -> southwest | diğer
+s034 tr_text east -> southeast | fazladan bileşen (düz yön yerine çapraz)
+s035 tr_text southwest -> west | eksik bileşen (çapraz yön yerine düz)
+s035 image_tr southwest -> northeast | ters yön
+s036 tr_text northwest -> west | eksik bileşen (çapraz yön yerine düz)
+s036 en_text northwest -> west | eksik bileşen (çapraz yön yerine düz)
+s038 tr_text southeast -> southwest | diğer
+s039 tr_text west -> northwest | fazladan bileşen (düz yön yerine çapraz)
+s040 tr_text southwest -> west | eksik bileşen (çapraz yön yerine düz)
+s041 tr_text southeast -> south | eksik bileşen (çapraz yön yerine düz)
+s043 tr_text northwest -> west | eksik bileşen (çapraz yön yerine düz)
+s044 tr_text south -> west | diğer
+s044 image south -> southeast | fazladan bileşen (düz yön yerine çapraz)
+s044 image_tr south -> southeast | fazladan bileşen (düz yön yerine çapraz)
+s046 tr_text southwest -> northwest | diğer
+s047 tr_text north -> northeast | fazladan bileşen (düz yön yerine çapraz)
+s048 tr_text east -> northwest | diğer
+s049 tr_text southeast -> southwest | diğer
+s051 tr_text south -> east | diğer
+s052 tr_text northeast -> east | eksik bileşen (çapraz yön yerine düz)
+s055 tr_text north -> northeast | fazladan bileşen (düz yön yerine çapraz)
+s055 image north -> northwest | fazladan bileşen (düz yön yerine çapraz)
+s055 image_tr north -> northwest | fazladan bileşen (düz yön yerine çapraz)
+s012 image south -> southeast | fazladan bileşen (düz yön yerine çapraz)
+s017 en_text north -> northeast | fazladan bileşen (düz yön yerine çapraz)
+s026 image north -> northwest | fazladan bileşen (düz yön yerine çapraz)

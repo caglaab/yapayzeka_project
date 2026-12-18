@@ -1,0 +1,2298 @@
+[
+  {
+    "id": "s001",
+    "names": [
+      "Kaan",
+      "Ceren",
+      "Ada",
+      "Deniz"
+    ],
+    "dirs": [
+      "southwest",
+      "south",
+      "southeast"
+    ],
+    "pos": {
+      "Kaan": [
+        0,
+        -3
+      ],
+      "Ceren": [
+        1,
+        -2
+      ],
+      "Ada": [
+        1,
+        -1
+      ],
+      "Deniz": [
+        0,
+        0
+      ]
+    },
+    "a": "Kaan",
+    "c": "Deniz",
+    "answer_en": "south",
+    "answer_tr": "güney",
+    "text_tr": "Kaan, Ceren'in güneybatısında. Ceren, Ada'nın güneyinde. Ada, Deniz'in güneydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Kaan, Deniz'e göre hangi yönde?",
+    "text_en": "Kaan is to the southwest of Ceren. Ceren is to the south of Ada. Ada is to the southeast of Deniz. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Kaan from Deniz?",
+    "question_image": "In which direction is Kaan from Deniz?",
+    "question_image_tr": "Kaan, Deniz'e göre hangi yönde?",
+    "image": "data\\images\\s001.png"
+  },
+  {
+    "id": "s002",
+    "names": [
+      "Bora",
+      "Elif",
+      "Zeynep",
+      "Emre"
+    ],
+    "dirs": [
+      "southeast",
+      "north",
+      "southwest"
+    ],
+    "pos": {
+      "Bora": [
+        0,
+        -1
+      ],
+      "Elif": [
+        -1,
+        0
+      ],
+      "Zeynep": [
+        -1,
+        -1
+      ],
+      "Emre": [
+        0,
+        0
+      ]
+    },
+    "a": "Bora",
+    "c": "Emre",
+    "answer_en": "south",
+    "answer_tr": "güney",
+    "text_tr": "Bora, Elif'in güneydoğusunda. Elif, Zeynep'in kuzeyinde. Zeynep, Emre'nin güneybatısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Bora, Emre'ye göre hangi yönde?",
+    "text_en": "Bora is to the southeast of Elif. Elif is to the north of Zeynep. Zeynep is to the southwest of Emre. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Bora from Emre?",
+    "question_image": "In which direction is Bora from Emre?",
+    "question_image_tr": "Bora, Emre'ye göre hangi yönde?",
+    "image": "data\\images\\s002.png"
+  },
+  {
+    "id": "s003",
+    "names": [
+      "Ceren",
+      "Ada",
+      "Deniz",
+      "Elif"
+    ],
+    "dirs": [
+      "west",
+      "north",
+      "northeast"
+    ],
+    "pos": {
+      "Ceren": [
+        0,
+        2
+      ],
+      "Ada": [
+        1,
+        2
+      ],
+      "Deniz": [
+        1,
+        1
+      ],
+      "Elif": [
+        0,
+        0
+      ]
+    },
+    "a": "Ceren",
+    "c": "Elif",
+    "answer_en": "north",
+    "answer_tr": "kuzey",
+    "text_tr": "Ceren, Ada'nın batısında. Ada, Deniz'in kuzeyinde. Deniz, Elif'in kuzeydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ceren, Elif'e göre hangi yönde?",
+    "text_en": "Ceren is to the west of Ada. Ada is to the north of Deniz. Deniz is to the northeast of Elif. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ceren from Elif?",
+    "question_image": "In which direction is Ceren from Elif?",
+    "question_image_tr": "Ceren, Elif'e göre hangi yönde?",
+    "image": "data\\images\\s003.png"
+  },
+  {
+    "id": "s004",
+    "names": [
+      "Selin",
+      "Zeynep",
+      "Ceren",
+      "Kaan"
+    ],
+    "dirs": [
+      "northwest",
+      "west",
+      "southeast"
+    ],
+    "pos": {
+      "Selin": [
+        -1,
+        0
+      ],
+      "Zeynep": [
+        0,
+        -1
+      ],
+      "Ceren": [
+        1,
+        -1
+      ],
+      "Kaan": [
+        0,
+        0
+      ]
+    },
+    "a": "Selin",
+    "c": "Kaan",
+    "answer_en": "west",
+    "answer_tr": "batı",
+    "text_tr": "Selin, Zeynep'in kuzeybatısında. Zeynep, Ceren'in batısında. Ceren, Kaan'ın güneydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Selin, Kaan'a göre hangi yönde?",
+    "text_en": "Selin is to the northwest of Zeynep. Zeynep is to the west of Ceren. Ceren is to the southeast of Kaan. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Selin from Kaan?",
+    "question_image": "In which direction is Selin from Kaan?",
+    "question_image_tr": "Selin, Kaan'a göre hangi yönde?",
+    "image": "data\\images\\s004.png"
+  },
+  {
+    "id": "s005",
+    "names": [
+      "Elif",
+      "Emre",
+      "Mert",
+      "Deniz"
+    ],
+    "dirs": [
+      "west",
+      "west",
+      "southeast"
+    ],
+    "pos": {
+      "Elif": [
+        -1,
+        -1
+      ],
+      "Emre": [
+        0,
+        -1
+      ],
+      "Mert": [
+        1,
+        -1
+      ],
+      "Deniz": [
+        0,
+        0
+      ]
+    },
+    "a": "Elif",
+    "c": "Deniz",
+    "answer_en": "southwest",
+    "answer_tr": "güneybatı",
+    "text_tr": "Elif, Emre'nin batısında. Emre, Mert'in batısında. Mert, Deniz'in güneydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Elif, Deniz'e göre hangi yönde?",
+    "text_en": "Elif is to the west of Emre. Emre is to the west of Mert. Mert is to the southeast of Deniz. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Elif from Deniz?",
+    "question_image": "In which direction is Elif from Deniz?",
+    "question_image_tr": "Elif, Deniz'e göre hangi yönde?",
+    "image": "data\\images\\s005.png"
+  },
+  {
+    "id": "s006",
+    "names": [
+      "Elif",
+      "Ada",
+      "Zeynep",
+      "Kaan"
+    ],
+    "dirs": [
+      "south",
+      "east",
+      "northeast"
+    ],
+    "pos": {
+      "Elif": [
+        2,
+        0
+      ],
+      "Ada": [
+        2,
+        1
+      ],
+      "Zeynep": [
+        1,
+        1
+      ],
+      "Kaan": [
+        0,
+        0
+      ]
+    },
+    "a": "Elif",
+    "c": "Kaan",
+    "answer_en": "east",
+    "answer_tr": "doğu",
+    "text_tr": "Elif, Ada'nın güneyinde. Ada, Zeynep'in doğusunda. Zeynep, Kaan'ın kuzeydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Elif, Kaan'a göre hangi yönde?",
+    "text_en": "Elif is to the south of Ada. Ada is to the east of Zeynep. Zeynep is to the northeast of Kaan. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Elif from Kaan?",
+    "question_image": "In which direction is Elif from Kaan?",
+    "question_image_tr": "Elif, Kaan'a göre hangi yönde?",
+    "image": "data\\images\\s006.png"
+  },
+  {
+    "id": "s007",
+    "names": [
+      "Elif",
+      "Bora",
+      "Mert",
+      "Ceren"
+    ],
+    "dirs": [
+      "northwest",
+      "west",
+      "south"
+    ],
+    "pos": {
+      "Elif": [
+        -2,
+        0
+      ],
+      "Bora": [
+        -1,
+        -1
+      ],
+      "Mert": [
+        0,
+        -1
+      ],
+      "Ceren": [
+        0,
+        0
+      ]
+    },
+    "a": "Elif",
+    "c": "Ceren",
+    "answer_en": "west",
+    "answer_tr": "batı",
+    "text_tr": "Elif, Bora'nın kuzeybatısında. Bora, Mert'in batısında. Mert, Ceren'in güneyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Elif, Ceren'e göre hangi yönde?",
+    "text_en": "Elif is to the northwest of Bora. Bora is to the west of Mert. Mert is to the south of Ceren. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Elif from Ceren?",
+    "question_image": "In which direction is Elif from Ceren?",
+    "question_image_tr": "Elif, Ceren'e göre hangi yönde?",
+    "image": "data\\images\\s007.png"
+  },
+  {
+    "id": "s008",
+    "names": [
+      "Emre",
+      "Ceren",
+      "Elif",
+      "Ada"
+    ],
+    "dirs": [
+      "south",
+      "east",
+      "southeast"
+    ],
+    "pos": {
+      "Emre": [
+        2,
+        -2
+      ],
+      "Ceren": [
+        2,
+        -1
+      ],
+      "Elif": [
+        1,
+        -1
+      ],
+      "Ada": [
+        0,
+        0
+      ]
+    },
+    "a": "Emre",
+    "c": "Ada",
+    "answer_en": "southeast",
+    "answer_tr": "güneydoğu",
+    "text_tr": "Emre, Ceren'in güneyinde. Ceren, Elif'in doğusunda. Elif, Ada'nın güneydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Emre, Ada'ya göre hangi yönde?",
+    "text_en": "Emre is to the south of Ceren. Ceren is to the east of Elif. Elif is to the southeast of Ada. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Emre from Ada?",
+    "question_image": "In which direction is Emre from Ada?",
+    "question_image_tr": "Emre, Ada'ya göre hangi yönde?",
+    "image": "data\\images\\s008.png"
+  },
+  {
+    "id": "s009",
+    "names": [
+      "Zeynep",
+      "Ceren",
+      "Elif",
+      "Kaan"
+    ],
+    "dirs": [
+      "east",
+      "south",
+      "west"
+    ],
+    "pos": {
+      "Zeynep": [
+        0,
+        -1
+      ],
+      "Ceren": [
+        -1,
+        -1
+      ],
+      "Elif": [
+        -1,
+        0
+      ],
+      "Kaan": [
+        0,
+        0
+      ]
+    },
+    "a": "Zeynep",
+    "c": "Kaan",
+    "answer_en": "south",
+    "answer_tr": "güney",
+    "text_tr": "Zeynep, Ceren'in doğusunda. Ceren, Elif'in güneyinde. Elif, Kaan'ın batısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Zeynep, Kaan'a göre hangi yönde?",
+    "text_en": "Zeynep is to the east of Ceren. Ceren is to the south of Elif. Elif is to the west of Kaan. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Zeynep from Kaan?",
+    "question_image": "In which direction is Zeynep from Kaan?",
+    "question_image_tr": "Zeynep, Kaan'a göre hangi yönde?",
+    "image": "data\\images\\s009.png"
+  },
+  {
+    "id": "s010",
+    "names": [
+      "Mert",
+      "Ceren",
+      "Bora",
+      "Kaan"
+    ],
+    "dirs": [
+      "west",
+      "southwest",
+      "northwest"
+    ],
+    "pos": {
+      "Mert": [
+        -3,
+        0
+      ],
+      "Ceren": [
+        -2,
+        0
+      ],
+      "Bora": [
+        -1,
+        1
+      ],
+      "Kaan": [
+        0,
+        0
+      ]
+    },
+    "a": "Mert",
+    "c": "Kaan",
+    "answer_en": "west",
+    "answer_tr": "batı",
+    "text_tr": "Mert, Ceren'in batısında. Ceren, Bora'nın güneybatısında. Bora, Kaan'ın kuzeybatısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Mert, Kaan'a göre hangi yönde?",
+    "text_en": "Mert is to the west of Ceren. Ceren is to the southwest of Bora. Bora is to the northwest of Kaan. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Mert from Kaan?",
+    "question_image": "In which direction is Mert from Kaan?",
+    "question_image_tr": "Mert, Kaan'a göre hangi yönde?",
+    "image": "data\\images\\s010.png"
+  },
+  {
+    "id": "s011",
+    "names": [
+      "Kaan",
+      "Mert",
+      "Elif",
+      "Zeynep"
+    ],
+    "dirs": [
+      "north",
+      "northeast",
+      "east"
+    ],
+    "pos": {
+      "Kaan": [
+        2,
+        2
+      ],
+      "Mert": [
+        2,
+        1
+      ],
+      "Elif": [
+        1,
+        0
+      ],
+      "Zeynep": [
+        0,
+        0
+      ]
+    },
+    "a": "Kaan",
+    "c": "Zeynep",
+    "answer_en": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "text_tr": "Kaan, Mert'in kuzeyinde. Mert, Elif'in kuzeydoğusunda. Elif, Zeynep'in doğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Kaan, Zeynep'e göre hangi yönde?",
+    "text_en": "Kaan is to the north of Mert. Mert is to the northeast of Elif. Elif is to the east of Zeynep. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Kaan from Zeynep?",
+    "question_image": "In which direction is Kaan from Zeynep?",
+    "question_image_tr": "Kaan, Zeynep'e göre hangi yönde?",
+    "image": "data\\images\\s011.png"
+  },
+  {
+    "id": "s012",
+    "names": [
+      "Ceren",
+      "Kaan",
+      "Bora",
+      "Elif"
+    ],
+    "dirs": [
+      "southeast",
+      "south",
+      "west"
+    ],
+    "pos": {
+      "Ceren": [
+        0,
+        -2
+      ],
+      "Kaan": [
+        -1,
+        -1
+      ],
+      "Bora": [
+        -1,
+        0
+      ],
+      "Elif": [
+        0,
+        0
+      ]
+    },
+    "a": "Ceren",
+    "c": "Elif",
+    "answer_en": "south",
+    "answer_tr": "güney",
+    "text_tr": "Ceren, Kaan'ın güneydoğusunda. Kaan, Bora'nın güneyinde. Bora, Elif'in batısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ceren, Elif'e göre hangi yönde?",
+    "text_en": "Ceren is to the southeast of Kaan. Kaan is to the south of Bora. Bora is to the west of Elif. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ceren from Elif?",
+    "question_image": "In which direction is Ceren from Elif?",
+    "question_image_tr": "Ceren, Elif'e göre hangi yönde?",
+    "image": "data\\images\\s012.png"
+  },
+  {
+    "id": "s013",
+    "names": [
+      "Mert",
+      "Kaan",
+      "Elif",
+      "Ada"
+    ],
+    "dirs": [
+      "north",
+      "southwest",
+      "south"
+    ],
+    "pos": {
+      "Mert": [
+        -1,
+        -1
+      ],
+      "Kaan": [
+        -1,
+        -2
+      ],
+      "Elif": [
+        0,
+        -1
+      ],
+      "Ada": [
+        0,
+        0
+      ]
+    },
+    "a": "Mert",
+    "c": "Ada",
+    "answer_en": "southwest",
+    "answer_tr": "güneybatı",
+    "text_tr": "Mert, Kaan'ın kuzeyinde. Kaan, Elif'in güneybatısında. Elif, Ada'nın güneyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Mert, Ada'ya göre hangi yönde?",
+    "text_en": "Mert is to the north of Kaan. Kaan is to the southwest of Elif. Elif is to the south of Ada. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Mert from Ada?",
+    "question_image": "In which direction is Mert from Ada?",
+    "question_image_tr": "Mert, Ada'ya göre hangi yönde?",
+    "image": "data\\images\\s013.png"
+  },
+  {
+    "id": "s014",
+    "names": [
+      "Elif",
+      "Emre",
+      "Ceren",
+      "Bora"
+    ],
+    "dirs": [
+      "northwest",
+      "east",
+      "southeast"
+    ],
+    "pos": {
+      "Elif": [
+        1,
+        0
+      ],
+      "Emre": [
+        2,
+        -1
+      ],
+      "Ceren": [
+        1,
+        -1
+      ],
+      "Bora": [
+        0,
+        0
+      ]
+    },
+    "a": "Elif",
+    "c": "Bora",
+    "answer_en": "east",
+    "answer_tr": "doğu",
+    "text_tr": "Elif, Emre'nin kuzeybatısında. Emre, Ceren'in doğusunda. Ceren, Bora'nın güneydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Elif, Bora'ya göre hangi yönde?",
+    "text_en": "Elif is to the northwest of Emre. Emre is to the east of Ceren. Ceren is to the southeast of Bora. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Elif from Bora?",
+    "question_image": "In which direction is Elif from Bora?",
+    "question_image_tr": "Elif, Bora'ya göre hangi yönde?",
+    "image": "data\\images\\s014.png"
+  },
+  {
+    "id": "s015",
+    "names": [
+      "Elif",
+      "Selin",
+      "Deniz",
+      "Bora"
+    ],
+    "dirs": [
+      "north",
+      "west",
+      "southwest"
+    ],
+    "pos": {
+      "Elif": [
+        -2,
+        0
+      ],
+      "Selin": [
+        -2,
+        -1
+      ],
+      "Deniz": [
+        -1,
+        -1
+      ],
+      "Bora": [
+        0,
+        0
+      ]
+    },
+    "a": "Elif",
+    "c": "Bora",
+    "answer_en": "west",
+    "answer_tr": "batı",
+    "text_tr": "Elif, Selin'in kuzeyinde. Selin, Deniz'in batısında. Deniz, Bora'nın güneybatısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Elif, Bora'ya göre hangi yönde?",
+    "text_en": "Elif is to the north of Selin. Selin is to the west of Deniz. Deniz is to the southwest of Bora. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Elif from Bora?",
+    "question_image": "In which direction is Elif from Bora?",
+    "question_image_tr": "Elif, Bora'ya göre hangi yönde?",
+    "image": "data\\images\\s015.png"
+  },
+  {
+    "id": "s016",
+    "names": [
+      "Ceren",
+      "Zeynep",
+      "Bora",
+      "Kaan"
+    ],
+    "dirs": [
+      "northeast",
+      "east",
+      "north"
+    ],
+    "pos": {
+      "Ceren": [
+        2,
+        2
+      ],
+      "Zeynep": [
+        1,
+        1
+      ],
+      "Bora": [
+        0,
+        1
+      ],
+      "Kaan": [
+        0,
+        0
+      ]
+    },
+    "a": "Ceren",
+    "c": "Kaan",
+    "answer_en": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "text_tr": "Ceren, Zeynep'in kuzeydoğusunda. Zeynep, Bora'nın doğusunda. Bora, Kaan'ın kuzeyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ceren, Kaan'a göre hangi yönde?",
+    "text_en": "Ceren is to the northeast of Zeynep. Zeynep is to the east of Bora. Bora is to the north of Kaan. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ceren from Kaan?",
+    "question_image": "In which direction is Ceren from Kaan?",
+    "question_image_tr": "Ceren, Kaan'a göre hangi yönde?",
+    "image": "data\\images\\s016.png"
+  },
+  {
+    "id": "s017",
+    "names": [
+      "Bora",
+      "Kaan",
+      "Ada",
+      "Elif"
+    ],
+    "dirs": [
+      "north",
+      "northwest",
+      "east"
+    ],
+    "pos": {
+      "Bora": [
+        0,
+        2
+      ],
+      "Kaan": [
+        0,
+        1
+      ],
+      "Ada": [
+        1,
+        0
+      ],
+      "Elif": [
+        0,
+        0
+      ]
+    },
+    "a": "Bora",
+    "c": "Elif",
+    "answer_en": "north",
+    "answer_tr": "kuzey",
+    "text_tr": "Bora, Kaan'ın kuzeyinde. Kaan, Ada'nın kuzeybatısında. Ada, Elif'in doğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Bora, Elif'e göre hangi yönde?",
+    "text_en": "Bora is to the north of Kaan. Kaan is to the northwest of Ada. Ada is to the east of Elif. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Bora from Elif?",
+    "question_image": "In which direction is Bora from Elif?",
+    "question_image_tr": "Bora, Elif'e göre hangi yönde?",
+    "image": "data\\images\\s017.png"
+  },
+  {
+    "id": "s018",
+    "names": [
+      "Elif",
+      "Ceren",
+      "Mert",
+      "Bora"
+    ],
+    "dirs": [
+      "north",
+      "southwest",
+      "north"
+    ],
+    "pos": {
+      "Elif": [
+        -1,
+        1
+      ],
+      "Ceren": [
+        -1,
+        0
+      ],
+      "Mert": [
+        0,
+        1
+      ],
+      "Bora": [
+        0,
+        0
+      ]
+    },
+    "a": "Elif",
+    "c": "Bora",
+    "answer_en": "northwest",
+    "answer_tr": "kuzeybatı",
+    "text_tr": "Elif, Ceren'in kuzeyinde. Ceren, Mert'in güneybatısında. Mert, Bora'nın kuzeyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Elif, Bora'ya göre hangi yönde?",
+    "text_en": "Elif is to the north of Ceren. Ceren is to the southwest of Mert. Mert is to the north of Bora. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Elif from Bora?",
+    "question_image": "In which direction is Elif from Bora?",
+    "question_image_tr": "Elif, Bora'ya göre hangi yönde?",
+    "image": "data\\images\\s018.png"
+  },
+  {
+    "id": "s019",
+    "names": [
+      "Ceren",
+      "Zeynep",
+      "Kaan",
+      "Elif"
+    ],
+    "dirs": [
+      "west",
+      "northeast",
+      "southeast"
+    ],
+    "pos": {
+      "Ceren": [
+        1,
+        0
+      ],
+      "Zeynep": [
+        2,
+        0
+      ],
+      "Kaan": [
+        1,
+        -1
+      ],
+      "Elif": [
+        0,
+        0
+      ]
+    },
+    "a": "Ceren",
+    "c": "Elif",
+    "answer_en": "east",
+    "answer_tr": "doğu",
+    "text_tr": "Ceren, Zeynep'in batısında. Zeynep, Kaan'ın kuzeydoğusunda. Kaan, Elif'in güneydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ceren, Elif'e göre hangi yönde?",
+    "text_en": "Ceren is to the west of Zeynep. Zeynep is to the northeast of Kaan. Kaan is to the southeast of Elif. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ceren from Elif?",
+    "question_image": "In which direction is Ceren from Elif?",
+    "question_image_tr": "Ceren, Elif'e göre hangi yönde?",
+    "image": "data\\images\\s019.png"
+  },
+  {
+    "id": "s020",
+    "names": [
+      "Selin",
+      "Ada",
+      "Mert",
+      "Ceren"
+    ],
+    "dirs": [
+      "southeast",
+      "west",
+      "west"
+    ],
+    "pos": {
+      "Selin": [
+        -1,
+        -1
+      ],
+      "Ada": [
+        -2,
+        0
+      ],
+      "Mert": [
+        -1,
+        0
+      ],
+      "Ceren": [
+        0,
+        0
+      ]
+    },
+    "a": "Selin",
+    "c": "Ceren",
+    "answer_en": "southwest",
+    "answer_tr": "güneybatı",
+    "text_tr": "Selin, Ada'nın güneydoğusunda. Ada, Mert'in batısında. Mert, Ceren'in batısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Selin, Ceren'e göre hangi yönde?",
+    "text_en": "Selin is to the southeast of Ada. Ada is to the west of Mert. Mert is to the west of Ceren. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Selin from Ceren?",
+    "question_image": "In which direction is Selin from Ceren?",
+    "question_image_tr": "Selin, Ceren'e göre hangi yönde?",
+    "image": "data\\images\\s020.png"
+  },
+  {
+    "id": "s021",
+    "names": [
+      "Deniz",
+      "Selin",
+      "Emre",
+      "Mert"
+    ],
+    "dirs": [
+      "north",
+      "northeast",
+      "west"
+    ],
+    "pos": {
+      "Deniz": [
+        0,
+        2
+      ],
+      "Selin": [
+        0,
+        1
+      ],
+      "Emre": [
+        -1,
+        0
+      ],
+      "Mert": [
+        0,
+        0
+      ]
+    },
+    "a": "Deniz",
+    "c": "Mert",
+    "answer_en": "north",
+    "answer_tr": "kuzey",
+    "text_tr": "Deniz, Selin'in kuzeyinde. Selin, Emre'nin kuzeydoğusunda. Emre, Mert'in batısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Deniz, Mert'e göre hangi yönde?",
+    "text_en": "Deniz is to the north of Selin. Selin is to the northeast of Emre. Emre is to the west of Mert. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Deniz from Mert?",
+    "question_image": "In which direction is Deniz from Mert?",
+    "question_image_tr": "Deniz, Mert'e göre hangi yönde?",
+    "image": "data\\images\\s021.png"
+  },
+  {
+    "id": "s022",
+    "names": [
+      "Selin",
+      "Deniz",
+      "Kaan",
+      "Ceren"
+    ],
+    "dirs": [
+      "south",
+      "southeast",
+      "north"
+    ],
+    "pos": {
+      "Selin": [
+        1,
+        -1
+      ],
+      "Deniz": [
+        1,
+        0
+      ],
+      "Kaan": [
+        0,
+        1
+      ],
+      "Ceren": [
+        0,
+        0
+      ]
+    },
+    "a": "Selin",
+    "c": "Ceren",
+    "answer_en": "southeast",
+    "answer_tr": "güneydoğu",
+    "text_tr": "Selin, Deniz'in güneyinde. Deniz, Kaan'ın güneydoğusunda. Kaan, Ceren'in kuzeyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Selin, Ceren'e göre hangi yönde?",
+    "text_en": "Selin is to the south of Deniz. Deniz is to the southeast of Kaan. Kaan is to the north of Ceren. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Selin from Ceren?",
+    "question_image": "In which direction is Selin from Ceren?",
+    "question_image_tr": "Selin, Ceren'e göre hangi yönde?",
+    "image": "data\\images\\s022.png"
+  },
+  {
+    "id": "s023",
+    "names": [
+      "Selin",
+      "Deniz",
+      "Elif",
+      "Zeynep"
+    ],
+    "dirs": [
+      "northwest",
+      "northeast",
+      "southeast"
+    ],
+    "pos": {
+      "Selin": [
+        1,
+        1
+      ],
+      "Deniz": [
+        2,
+        0
+      ],
+      "Elif": [
+        1,
+        -1
+      ],
+      "Zeynep": [
+        0,
+        0
+      ]
+    },
+    "a": "Selin",
+    "c": "Zeynep",
+    "answer_en": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "text_tr": "Selin, Deniz'in kuzeybatısında. Deniz, Elif'in kuzeydoğusunda. Elif, Zeynep'in güneydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Selin, Zeynep'e göre hangi yönde?",
+    "text_en": "Selin is to the northwest of Deniz. Deniz is to the northeast of Elif. Elif is to the southeast of Zeynep. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Selin from Zeynep?",
+    "question_image": "In which direction is Selin from Zeynep?",
+    "question_image_tr": "Selin, Zeynep'e göre hangi yönde?",
+    "image": "data\\images\\s023.png"
+  },
+  {
+    "id": "s024",
+    "names": [
+      "Zeynep",
+      "Selin",
+      "Kaan",
+      "Mert"
+    ],
+    "dirs": [
+      "east",
+      "southeast",
+      "west"
+    ],
+    "pos": {
+      "Zeynep": [
+        1,
+        -1
+      ],
+      "Selin": [
+        0,
+        -1
+      ],
+      "Kaan": [
+        -1,
+        0
+      ],
+      "Mert": [
+        0,
+        0
+      ]
+    },
+    "a": "Zeynep",
+    "c": "Mert",
+    "answer_en": "southeast",
+    "answer_tr": "güneydoğu",
+    "text_tr": "Zeynep, Selin'in doğusunda. Selin, Kaan'ın güneydoğusunda. Kaan, Mert'in batısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Zeynep, Mert'e göre hangi yönde?",
+    "text_en": "Zeynep is to the east of Selin. Selin is to the southeast of Kaan. Kaan is to the west of Mert. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Zeynep from Mert?",
+    "question_image": "In which direction is Zeynep from Mert?",
+    "question_image_tr": "Zeynep, Mert'e göre hangi yönde?",
+    "image": "data\\images\\s024.png"
+  },
+  {
+    "id": "s025",
+    "names": [
+      "Emre",
+      "Mert",
+      "Kaan",
+      "Bora"
+    ],
+    "dirs": [
+      "southeast",
+      "northeast",
+      "west"
+    ],
+    "pos": {
+      "Emre": [
+        1,
+        0
+      ],
+      "Mert": [
+        0,
+        1
+      ],
+      "Kaan": [
+        -1,
+        0
+      ],
+      "Bora": [
+        0,
+        0
+      ]
+    },
+    "a": "Emre",
+    "c": "Bora",
+    "answer_en": "east",
+    "answer_tr": "doğu",
+    "text_tr": "Emre, Mert'in güneydoğusunda. Mert, Kaan'ın kuzeydoğusunda. Kaan, Bora'nın batısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Emre, Bora'ya göre hangi yönde?",
+    "text_en": "Emre is to the southeast of Mert. Mert is to the northeast of Kaan. Kaan is to the west of Bora. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Emre from Bora?",
+    "question_image": "In which direction is Emre from Bora?",
+    "question_image_tr": "Emre, Bora'ya göre hangi yönde?",
+    "image": "data\\images\\s025.png"
+  },
+  {
+    "id": "s026",
+    "names": [
+      "Deniz",
+      "Ceren",
+      "Emre",
+      "Ada"
+    ],
+    "dirs": [
+      "northwest",
+      "north",
+      "northeast"
+    ],
+    "pos": {
+      "Deniz": [
+        0,
+        3
+      ],
+      "Ceren": [
+        1,
+        2
+      ],
+      "Emre": [
+        1,
+        1
+      ],
+      "Ada": [
+        0,
+        0
+      ]
+    },
+    "a": "Deniz",
+    "c": "Ada",
+    "answer_en": "north",
+    "answer_tr": "kuzey",
+    "text_tr": "Deniz, Ceren'in kuzeybatısında. Ceren, Emre'nin kuzeyinde. Emre, Ada'nın kuzeydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Deniz, Ada'ya göre hangi yönde?",
+    "text_en": "Deniz is to the northwest of Ceren. Ceren is to the north of Emre. Emre is to the northeast of Ada. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Deniz from Ada?",
+    "question_image": "In which direction is Deniz from Ada?",
+    "question_image_tr": "Deniz, Ada'ya göre hangi yönde?",
+    "image": "data\\images\\s026.png"
+  },
+  {
+    "id": "s027",
+    "names": [
+      "Selin",
+      "Elif",
+      "Bora",
+      "Kaan"
+    ],
+    "dirs": [
+      "east",
+      "northwest",
+      "east"
+    ],
+    "pos": {
+      "Selin": [
+        1,
+        1
+      ],
+      "Elif": [
+        0,
+        1
+      ],
+      "Bora": [
+        1,
+        0
+      ],
+      "Kaan": [
+        0,
+        0
+      ]
+    },
+    "a": "Selin",
+    "c": "Kaan",
+    "answer_en": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "text_tr": "Selin, Elif'in doğusunda. Elif, Bora'nın kuzeybatısında. Bora, Kaan'ın doğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Selin, Kaan'a göre hangi yönde?",
+    "text_en": "Selin is to the east of Elif. Elif is to the northwest of Bora. Bora is to the east of Kaan. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Selin from Kaan?",
+    "question_image": "In which direction is Selin from Kaan?",
+    "question_image_tr": "Selin, Kaan'a göre hangi yönde?",
+    "image": "data\\images\\s027.png"
+  },
+  {
+    "id": "s028",
+    "names": [
+      "Kaan",
+      "Bora",
+      "Emre",
+      "Ada"
+    ],
+    "dirs": [
+      "northeast",
+      "south",
+      "southwest"
+    ],
+    "pos": {
+      "Kaan": [
+        0,
+        -1
+      ],
+      "Bora": [
+        -1,
+        -2
+      ],
+      "Emre": [
+        -1,
+        -1
+      ],
+      "Ada": [
+        0,
+        0
+      ]
+    },
+    "a": "Kaan",
+    "c": "Ada",
+    "answer_en": "south",
+    "answer_tr": "güney",
+    "text_tr": "Kaan, Bora'nın kuzeydoğusunda. Bora, Emre'nin güneyinde. Emre, Ada'nın güneybatısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Kaan, Ada'ya göre hangi yönde?",
+    "text_en": "Kaan is to the northeast of Bora. Bora is to the south of Emre. Emre is to the southwest of Ada. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Kaan from Ada?",
+    "question_image": "In which direction is Kaan from Ada?",
+    "question_image_tr": "Kaan, Ada'ya göre hangi yönde?",
+    "image": "data\\images\\s028.png"
+  },
+  {
+    "id": "s029",
+    "names": [
+      "Ceren",
+      "Emre",
+      "Selin",
+      "Kaan"
+    ],
+    "dirs": [
+      "northwest",
+      "northeast",
+      "north"
+    ],
+    "pos": {
+      "Ceren": [
+        0,
+        3
+      ],
+      "Emre": [
+        1,
+        2
+      ],
+      "Selin": [
+        0,
+        1
+      ],
+      "Kaan": [
+        0,
+        0
+      ]
+    },
+    "a": "Ceren",
+    "c": "Kaan",
+    "answer_en": "north",
+    "answer_tr": "kuzey",
+    "text_tr": "Ceren, Emre'nin kuzeybatısında. Emre, Selin'in kuzeydoğusunda. Selin, Kaan'ın kuzeyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ceren, Kaan'a göre hangi yönde?",
+    "text_en": "Ceren is to the northwest of Emre. Emre is to the northeast of Selin. Selin is to the north of Kaan. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ceren from Kaan?",
+    "question_image": "In which direction is Ceren from Kaan?",
+    "question_image_tr": "Ceren, Kaan'a göre hangi yönde?",
+    "image": "data\\images\\s029.png"
+  },
+  {
+    "id": "s030",
+    "names": [
+      "Ceren",
+      "Mert",
+      "Bora",
+      "Selin"
+    ],
+    "dirs": [
+      "east",
+      "northeast",
+      "south"
+    ],
+    "pos": {
+      "Ceren": [
+        2,
+        0
+      ],
+      "Mert": [
+        1,
+        0
+      ],
+      "Bora": [
+        0,
+        -1
+      ],
+      "Selin": [
+        0,
+        0
+      ]
+    },
+    "a": "Ceren",
+    "c": "Selin",
+    "answer_en": "east",
+    "answer_tr": "doğu",
+    "text_tr": "Ceren, Mert'in doğusunda. Mert, Bora'nın kuzeydoğusunda. Bora, Selin'in güneyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ceren, Selin'e göre hangi yönde?",
+    "text_en": "Ceren is to the east of Mert. Mert is to the northeast of Bora. Bora is to the south of Selin. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ceren from Selin?",
+    "question_image": "In which direction is Ceren from Selin?",
+    "question_image_tr": "Ceren, Selin'e göre hangi yönde?",
+    "image": "data\\images\\s030.png"
+  },
+  {
+    "id": "s031",
+    "names": [
+      "Selin",
+      "Elif",
+      "Ada",
+      "Deniz"
+    ],
+    "dirs": [
+      "north",
+      "northeast",
+      "east"
+    ],
+    "pos": {
+      "Selin": [
+        2,
+        2
+      ],
+      "Elif": [
+        2,
+        1
+      ],
+      "Ada": [
+        1,
+        0
+      ],
+      "Deniz": [
+        0,
+        0
+      ]
+    },
+    "a": "Selin",
+    "c": "Deniz",
+    "answer_en": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "text_tr": "Selin, Elif'in kuzeyinde. Elif, Ada'nın kuzeydoğusunda. Ada, Deniz'in doğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Selin, Deniz'e göre hangi yönde?",
+    "text_en": "Selin is to the north of Elif. Elif is to the northeast of Ada. Ada is to the east of Deniz. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Selin from Deniz?",
+    "question_image": "In which direction is Selin from Deniz?",
+    "question_image_tr": "Selin, Deniz'e göre hangi yönde?",
+    "image": "data\\images\\s031.png"
+  },
+  {
+    "id": "s032",
+    "names": [
+      "Ada",
+      "Mert",
+      "Elif",
+      "Bora"
+    ],
+    "dirs": [
+      "north",
+      "west",
+      "south"
+    ],
+    "pos": {
+      "Ada": [
+        -1,
+        0
+      ],
+      "Mert": [
+        -1,
+        -1
+      ],
+      "Elif": [
+        0,
+        -1
+      ],
+      "Bora": [
+        0,
+        0
+      ]
+    },
+    "a": "Ada",
+    "c": "Bora",
+    "answer_en": "west",
+    "answer_tr": "batı",
+    "text_tr": "Ada, Mert'in kuzeyinde. Mert, Elif'in batısında. Elif, Bora'nın güneyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ada, Bora'ya göre hangi yönde?",
+    "text_en": "Ada is to the north of Mert. Mert is to the west of Elif. Elif is to the south of Bora. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ada from Bora?",
+    "question_image": "In which direction is Ada from Bora?",
+    "question_image_tr": "Ada, Bora'ya göre hangi yönde?",
+    "image": "data\\images\\s032.png"
+  },
+  {
+    "id": "s033",
+    "names": [
+      "Mert",
+      "Bora",
+      "Elif",
+      "Kaan"
+    ],
+    "dirs": [
+      "west",
+      "north",
+      "northwest"
+    ],
+    "pos": {
+      "Mert": [
+        -2,
+        2
+      ],
+      "Bora": [
+        -1,
+        2
+      ],
+      "Elif": [
+        -1,
+        1
+      ],
+      "Kaan": [
+        0,
+        0
+      ]
+    },
+    "a": "Mert",
+    "c": "Kaan",
+    "answer_en": "northwest",
+    "answer_tr": "kuzeybatı",
+    "text_tr": "Mert, Bora'nın batısında. Bora, Elif'in kuzeyinde. Elif, Kaan'ın kuzeybatısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Mert, Kaan'a göre hangi yönde?",
+    "text_en": "Mert is to the west of Bora. Bora is to the north of Elif. Elif is to the northwest of Kaan. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Mert from Kaan?",
+    "question_image": "In which direction is Mert from Kaan?",
+    "question_image_tr": "Mert, Kaan'a göre hangi yönde?",
+    "image": "data\\images\\s033.png"
+  },
+  {
+    "id": "s034",
+    "names": [
+      "Ada",
+      "Elif",
+      "Bora",
+      "Mert"
+    ],
+    "dirs": [
+      "east",
+      "south",
+      "northeast"
+    ],
+    "pos": {
+      "Ada": [
+        2,
+        0
+      ],
+      "Elif": [
+        1,
+        0
+      ],
+      "Bora": [
+        1,
+        1
+      ],
+      "Mert": [
+        0,
+        0
+      ]
+    },
+    "a": "Ada",
+    "c": "Mert",
+    "answer_en": "east",
+    "answer_tr": "doğu",
+    "text_tr": "Ada, Elif'in doğusunda. Elif, Bora'nın güneyinde. Bora, Mert'in kuzeydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ada, Mert'e göre hangi yönde?",
+    "text_en": "Ada is to the east of Elif. Elif is to the south of Bora. Bora is to the northeast of Mert. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ada from Mert?",
+    "question_image": "In which direction is Ada from Mert?",
+    "question_image_tr": "Ada, Mert'e göre hangi yönde?",
+    "image": "data\\images\\s034.png"
+  },
+  {
+    "id": "s035",
+    "names": [
+      "Elif",
+      "Ceren",
+      "Kaan",
+      "Ada"
+    ],
+    "dirs": [
+      "south",
+      "west",
+      "southwest"
+    ],
+    "pos": {
+      "Elif": [
+        -2,
+        -2
+      ],
+      "Ceren": [
+        -2,
+        -1
+      ],
+      "Kaan": [
+        -1,
+        -1
+      ],
+      "Ada": [
+        0,
+        0
+      ]
+    },
+    "a": "Elif",
+    "c": "Ada",
+    "answer_en": "southwest",
+    "answer_tr": "güneybatı",
+    "text_tr": "Elif, Ceren'in güneyinde. Ceren, Kaan'ın batısında. Kaan, Ada'nın güneybatısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Elif, Ada'ya göre hangi yönde?",
+    "text_en": "Elif is to the south of Ceren. Ceren is to the west of Kaan. Kaan is to the southwest of Ada. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Elif from Ada?",
+    "question_image": "In which direction is Elif from Ada?",
+    "question_image_tr": "Elif, Ada'ya göre hangi yönde?",
+    "image": "data\\images\\s035.png"
+  },
+  {
+    "id": "s036",
+    "names": [
+      "Emre",
+      "Selin",
+      "Ceren",
+      "Mert"
+    ],
+    "dirs": [
+      "northwest",
+      "west",
+      "north"
+    ],
+    "pos": {
+      "Emre": [
+        -2,
+        2
+      ],
+      "Selin": [
+        -1,
+        1
+      ],
+      "Ceren": [
+        0,
+        1
+      ],
+      "Mert": [
+        0,
+        0
+      ]
+    },
+    "a": "Emre",
+    "c": "Mert",
+    "answer_en": "northwest",
+    "answer_tr": "kuzeybatı",
+    "text_tr": "Emre, Selin'in kuzeybatısında. Selin, Ceren'in batısında. Ceren, Mert'in kuzeyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Emre, Mert'e göre hangi yönde?",
+    "text_en": "Emre is to the northwest of Selin. Selin is to the west of Ceren. Ceren is to the north of Mert. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Emre from Mert?",
+    "question_image": "In which direction is Emre from Mert?",
+    "question_image_tr": "Emre, Mert'e göre hangi yönde?",
+    "image": "data\\images\\s036.png"
+  },
+  {
+    "id": "s037",
+    "names": [
+      "Selin",
+      "Zeynep",
+      "Ada",
+      "Kaan"
+    ],
+    "dirs": [
+      "southeast",
+      "south",
+      "east"
+    ],
+    "pos": {
+      "Selin": [
+        2,
+        -2
+      ],
+      "Zeynep": [
+        1,
+        -1
+      ],
+      "Ada": [
+        1,
+        0
+      ],
+      "Kaan": [
+        0,
+        0
+      ]
+    },
+    "a": "Selin",
+    "c": "Kaan",
+    "answer_en": "southeast",
+    "answer_tr": "güneydoğu",
+    "text_tr": "Selin, Zeynep'in güneydoğusunda. Zeynep, Ada'nın güneyinde. Ada, Kaan'ın doğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Selin, Kaan'a göre hangi yönde?",
+    "text_en": "Selin is to the southeast of Zeynep. Zeynep is to the south of Ada. Ada is to the east of Kaan. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Selin from Kaan?",
+    "question_image": "In which direction is Selin from Kaan?",
+    "question_image_tr": "Selin, Kaan'a göre hangi yönde?",
+    "image": "data\\images\\s037.png"
+  },
+  {
+    "id": "s038",
+    "names": [
+      "Ada",
+      "Emre",
+      "Deniz",
+      "Mert"
+    ],
+    "dirs": [
+      "south",
+      "southeast",
+      "east"
+    ],
+    "pos": {
+      "Ada": [
+        2,
+        -2
+      ],
+      "Emre": [
+        2,
+        -1
+      ],
+      "Deniz": [
+        1,
+        0
+      ],
+      "Mert": [
+        0,
+        0
+      ]
+    },
+    "a": "Ada",
+    "c": "Mert",
+    "answer_en": "southeast",
+    "answer_tr": "güneydoğu",
+    "text_tr": "Ada, Emre'nin güneyinde. Emre, Deniz'in güneydoğusunda. Deniz, Mert'in doğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ada, Mert'e göre hangi yönde?",
+    "text_en": "Ada is to the south of Emre. Emre is to the southeast of Deniz. Deniz is to the east of Mert. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ada from Mert?",
+    "question_image": "In which direction is Ada from Mert?",
+    "question_image_tr": "Ada, Mert'e göre hangi yönde?",
+    "image": "data\\images\\s038.png"
+  },
+  {
+    "id": "s039",
+    "names": [
+      "Ceren",
+      "Kaan",
+      "Mert",
+      "Ada"
+    ],
+    "dirs": [
+      "northwest",
+      "south",
+      "west"
+    ],
+    "pos": {
+      "Ceren": [
+        -2,
+        0
+      ],
+      "Kaan": [
+        -1,
+        -1
+      ],
+      "Mert": [
+        -1,
+        0
+      ],
+      "Ada": [
+        0,
+        0
+      ]
+    },
+    "a": "Ceren",
+    "c": "Ada",
+    "answer_en": "west",
+    "answer_tr": "batı",
+    "text_tr": "Ceren, Kaan'ın kuzeybatısında. Kaan, Mert'in güneyinde. Mert, Ada'nın batısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ceren, Ada'ya göre hangi yönde?",
+    "text_en": "Ceren is to the northwest of Kaan. Kaan is to the south of Mert. Mert is to the west of Ada. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ceren from Ada?",
+    "question_image": "In which direction is Ceren from Ada?",
+    "question_image_tr": "Ceren, Ada'ya göre hangi yönde?",
+    "image": "data\\images\\s039.png"
+  },
+  {
+    "id": "s040",
+    "names": [
+      "Emre",
+      "Deniz",
+      "Zeynep",
+      "Ada"
+    ],
+    "dirs": [
+      "southwest",
+      "west",
+      "south"
+    ],
+    "pos": {
+      "Emre": [
+        -2,
+        -2
+      ],
+      "Deniz": [
+        -1,
+        -1
+      ],
+      "Zeynep": [
+        0,
+        -1
+      ],
+      "Ada": [
+        0,
+        0
+      ]
+    },
+    "a": "Emre",
+    "c": "Ada",
+    "answer_en": "southwest",
+    "answer_tr": "güneybatı",
+    "text_tr": "Emre, Deniz'in güneybatısında. Deniz, Zeynep'in batısında. Zeynep, Ada'nın güneyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Emre, Ada'ya göre hangi yönde?",
+    "text_en": "Emre is to the southwest of Deniz. Deniz is to the west of Zeynep. Zeynep is to the south of Ada. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Emre from Ada?",
+    "question_image": "In which direction is Emre from Ada?",
+    "question_image_tr": "Emre, Ada'ya göre hangi yönde?",
+    "image": "data\\images\\s040.png"
+  },
+  {
+    "id": "s041",
+    "names": [
+      "Ada",
+      "Deniz",
+      "Mert",
+      "Elif"
+    ],
+    "dirs": [
+      "southwest",
+      "southeast",
+      "northeast"
+    ],
+    "pos": {
+      "Ada": [
+        1,
+        -1
+      ],
+      "Deniz": [
+        2,
+        0
+      ],
+      "Mert": [
+        1,
+        1
+      ],
+      "Elif": [
+        0,
+        0
+      ]
+    },
+    "a": "Ada",
+    "c": "Elif",
+    "answer_en": "southeast",
+    "answer_tr": "güneydoğu",
+    "text_tr": "Ada, Deniz'in güneybatısında. Deniz, Mert'in güneydoğusunda. Mert, Elif'in kuzeydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ada, Elif'e göre hangi yönde?",
+    "text_en": "Ada is to the southwest of Deniz. Deniz is to the southeast of Mert. Mert is to the northeast of Elif. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ada from Elif?",
+    "question_image": "In which direction is Ada from Elif?",
+    "question_image_tr": "Ada, Elif'e göre hangi yönde?",
+    "image": "data\\images\\s041.png"
+  },
+  {
+    "id": "s042",
+    "names": [
+      "Zeynep",
+      "Selin",
+      "Bora",
+      "Ada"
+    ],
+    "dirs": [
+      "southwest",
+      "west",
+      "south"
+    ],
+    "pos": {
+      "Zeynep": [
+        -2,
+        -2
+      ],
+      "Selin": [
+        -1,
+        -1
+      ],
+      "Bora": [
+        0,
+        -1
+      ],
+      "Ada": [
+        0,
+        0
+      ]
+    },
+    "a": "Zeynep",
+    "c": "Ada",
+    "answer_en": "southwest",
+    "answer_tr": "güneybatı",
+    "text_tr": "Zeynep, Selin'in güneybatısında. Selin, Bora'nın batısında. Bora, Ada'nın güneyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Zeynep, Ada'ya göre hangi yönde?",
+    "text_en": "Zeynep is to the southwest of Selin. Selin is to the west of Bora. Bora is to the south of Ada. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Zeynep from Ada?",
+    "question_image": "In which direction is Zeynep from Ada?",
+    "question_image_tr": "Zeynep, Ada'ya göre hangi yönde?",
+    "image": "data\\images\\s042.png"
+  },
+  {
+    "id": "s043",
+    "names": [
+      "Selin",
+      "Kaan",
+      "Ada",
+      "Elif"
+    ],
+    "dirs": [
+      "north",
+      "west",
+      "northwest"
+    ],
+    "pos": {
+      "Selin": [
+        -2,
+        2
+      ],
+      "Kaan": [
+        -2,
+        1
+      ],
+      "Ada": [
+        -1,
+        1
+      ],
+      "Elif": [
+        0,
+        0
+      ]
+    },
+    "a": "Selin",
+    "c": "Elif",
+    "answer_en": "northwest",
+    "answer_tr": "kuzeybatı",
+    "text_tr": "Selin, Kaan'ın kuzeyinde. Kaan, Ada'nın batısında. Ada, Elif'in kuzeybatısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Selin, Elif'e göre hangi yönde?",
+    "text_en": "Selin is to the north of Kaan. Kaan is to the west of Ada. Ada is to the northwest of Elif. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Selin from Elif?",
+    "question_image": "In which direction is Selin from Elif?",
+    "question_image_tr": "Selin, Elif'e göre hangi yönde?",
+    "image": "data\\images\\s043.png"
+  },
+  {
+    "id": "s044",
+    "names": [
+      "Kaan",
+      "Deniz",
+      "Ceren",
+      "Selin"
+    ],
+    "dirs": [
+      "southwest",
+      "south",
+      "southeast"
+    ],
+    "pos": {
+      "Kaan": [
+        0,
+        -3
+      ],
+      "Deniz": [
+        1,
+        -2
+      ],
+      "Ceren": [
+        1,
+        -1
+      ],
+      "Selin": [
+        0,
+        0
+      ]
+    },
+    "a": "Kaan",
+    "c": "Selin",
+    "answer_en": "south",
+    "answer_tr": "güney",
+    "text_tr": "Kaan, Deniz'in güneybatısında. Deniz, Ceren'in güneyinde. Ceren, Selin'in güneydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Kaan, Selin'e göre hangi yönde?",
+    "text_en": "Kaan is to the southwest of Deniz. Deniz is to the south of Ceren. Ceren is to the southeast of Selin. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Kaan from Selin?",
+    "question_image": "In which direction is Kaan from Selin?",
+    "question_image_tr": "Kaan, Selin'e göre hangi yönde?",
+    "image": "data\\images\\s044.png"
+  },
+  {
+    "id": "s045",
+    "names": [
+      "Mert",
+      "Ada",
+      "Elif",
+      "Bora"
+    ],
+    "dirs": [
+      "west",
+      "southwest",
+      "north"
+    ],
+    "pos": {
+      "Mert": [
+        -2,
+        0
+      ],
+      "Ada": [
+        -1,
+        0
+      ],
+      "Elif": [
+        0,
+        1
+      ],
+      "Bora": [
+        0,
+        0
+      ]
+    },
+    "a": "Mert",
+    "c": "Bora",
+    "answer_en": "west",
+    "answer_tr": "batı",
+    "text_tr": "Mert, Ada'nın batısında. Ada, Elif'in güneybatısında. Elif, Bora'nın kuzeyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Mert, Bora'ya göre hangi yönde?",
+    "text_en": "Mert is to the west of Ada. Ada is to the southwest of Elif. Elif is to the north of Bora. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Mert from Bora?",
+    "question_image": "In which direction is Mert from Bora?",
+    "question_image_tr": "Mert, Bora'ya göre hangi yönde?",
+    "image": "data\\images\\s045.png"
+  },
+  {
+    "id": "s046",
+    "names": [
+      "Zeynep",
+      "Mert",
+      "Ceren",
+      "Elif"
+    ],
+    "dirs": [
+      "west",
+      "southwest",
+      "south"
+    ],
+    "pos": {
+      "Zeynep": [
+        -2,
+        -2
+      ],
+      "Mert": [
+        -1,
+        -2
+      ],
+      "Ceren": [
+        0,
+        -1
+      ],
+      "Elif": [
+        0,
+        0
+      ]
+    },
+    "a": "Zeynep",
+    "c": "Elif",
+    "answer_en": "southwest",
+    "answer_tr": "güneybatı",
+    "text_tr": "Zeynep, Mert'in batısında. Mert, Ceren'in güneybatısında. Ceren, Elif'in güneyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Zeynep, Elif'e göre hangi yönde?",
+    "text_en": "Zeynep is to the west of Mert. Mert is to the southwest of Ceren. Ceren is to the south of Elif. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Zeynep from Elif?",
+    "question_image": "In which direction is Zeynep from Elif?",
+    "question_image_tr": "Zeynep, Elif'e göre hangi yönde?",
+    "image": "data\\images\\s046.png"
+  },
+  {
+    "id": "s047",
+    "names": [
+      "Bora",
+      "Kaan",
+      "Elif",
+      "Ada"
+    ],
+    "dirs": [
+      "north",
+      "northwest",
+      "northeast"
+    ],
+    "pos": {
+      "Bora": [
+        0,
+        3
+      ],
+      "Kaan": [
+        0,
+        2
+      ],
+      "Elif": [
+        1,
+        1
+      ],
+      "Ada": [
+        0,
+        0
+      ]
+    },
+    "a": "Bora",
+    "c": "Ada",
+    "answer_en": "north",
+    "answer_tr": "kuzey",
+    "text_tr": "Bora, Kaan'ın kuzeyinde. Kaan, Elif'in kuzeybatısında. Elif, Ada'nın kuzeydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Bora, Ada'ya göre hangi yönde?",
+    "text_en": "Bora is to the north of Kaan. Kaan is to the northwest of Elif. Elif is to the northeast of Ada. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Bora from Ada?",
+    "question_image": "In which direction is Bora from Ada?",
+    "question_image_tr": "Bora, Ada'ya göre hangi yönde?",
+    "image": "data\\images\\s047.png"
+  },
+  {
+    "id": "s048",
+    "names": [
+      "Kaan",
+      "Zeynep",
+      "Ada",
+      "Deniz"
+    ],
+    "dirs": [
+      "northeast",
+      "east",
+      "south"
+    ],
+    "pos": {
+      "Kaan": [
+        2,
+        0
+      ],
+      "Zeynep": [
+        1,
+        -1
+      ],
+      "Ada": [
+        0,
+        -1
+      ],
+      "Deniz": [
+        0,
+        0
+      ]
+    },
+    "a": "Kaan",
+    "c": "Deniz",
+    "answer_en": "east",
+    "answer_tr": "doğu",
+    "text_tr": "Kaan, Zeynep'in kuzeydoğusunda. Zeynep, Ada'nın doğusunda. Ada, Deniz'in güneyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Kaan, Deniz'e göre hangi yönde?",
+    "text_en": "Kaan is to the northeast of Zeynep. Zeynep is to the east of Ada. Ada is to the south of Deniz. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Kaan from Deniz?",
+    "question_image": "In which direction is Kaan from Deniz?",
+    "question_image_tr": "Kaan, Deniz'e göre hangi yönde?",
+    "image": "data\\images\\s048.png"
+  },
+  {
+    "id": "s049",
+    "names": [
+      "Selin",
+      "Ada",
+      "Mert",
+      "Ceren"
+    ],
+    "dirs": [
+      "east",
+      "southeast",
+      "west"
+    ],
+    "pos": {
+      "Selin": [
+        1,
+        -1
+      ],
+      "Ada": [
+        0,
+        -1
+      ],
+      "Mert": [
+        -1,
+        0
+      ],
+      "Ceren": [
+        0,
+        0
+      ]
+    },
+    "a": "Selin",
+    "c": "Ceren",
+    "answer_en": "southeast",
+    "answer_tr": "güneydoğu",
+    "text_tr": "Selin, Ada'nın doğusunda. Ada, Mert'in güneydoğusunda. Mert, Ceren'in batısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Selin, Ceren'e göre hangi yönde?",
+    "text_en": "Selin is to the east of Ada. Ada is to the southeast of Mert. Mert is to the west of Ceren. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Selin from Ceren?",
+    "question_image": "In which direction is Selin from Ceren?",
+    "question_image_tr": "Selin, Ceren'e göre hangi yönde?",
+    "image": "data\\images\\s049.png"
+  },
+  {
+    "id": "s050",
+    "names": [
+      "Emre",
+      "Ada",
+      "Elif",
+      "Mert"
+    ],
+    "dirs": [
+      "east",
+      "east",
+      "northwest"
+    ],
+    "pos": {
+      "Emre": [
+        1,
+        1
+      ],
+      "Ada": [
+        0,
+        1
+      ],
+      "Elif": [
+        -1,
+        1
+      ],
+      "Mert": [
+        0,
+        0
+      ]
+    },
+    "a": "Emre",
+    "c": "Mert",
+    "answer_en": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "text_tr": "Emre, Ada'nın doğusunda. Ada, Elif'in doğusunda. Elif, Mert'in kuzeybatısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Emre, Mert'e göre hangi yönde?",
+    "text_en": "Emre is to the east of Ada. Ada is to the east of Elif. Elif is to the northwest of Mert. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Emre from Mert?",
+    "question_image": "In which direction is Emre from Mert?",
+    "question_image_tr": "Emre, Mert'e göre hangi yönde?",
+    "image": "data\\images\\s050.png"
+  },
+  {
+    "id": "s051",
+    "names": [
+      "Bora",
+      "Elif",
+      "Deniz",
+      "Kaan"
+    ],
+    "dirs": [
+      "southeast",
+      "southwest",
+      "north"
+    ],
+    "pos": {
+      "Bora": [
+        0,
+        -1
+      ],
+      "Elif": [
+        -1,
+        0
+      ],
+      "Deniz": [
+        0,
+        1
+      ],
+      "Kaan": [
+        0,
+        0
+      ]
+    },
+    "a": "Bora",
+    "c": "Kaan",
+    "answer_en": "south",
+    "answer_tr": "güney",
+    "text_tr": "Bora, Elif'in güneydoğusunda. Elif, Deniz'in güneybatısında. Deniz, Kaan'ın kuzeyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Bora, Kaan'a göre hangi yönde?",
+    "text_en": "Bora is to the southeast of Elif. Elif is to the southwest of Deniz. Deniz is to the north of Kaan. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Bora from Kaan?",
+    "question_image": "In which direction is Bora from Kaan?",
+    "question_image_tr": "Bora, Kaan'a göre hangi yönde?",
+    "image": "data\\images\\s051.png"
+  },
+  {
+    "id": "s052",
+    "names": [
+      "Bora",
+      "Elif",
+      "Ceren",
+      "Ada"
+    ],
+    "dirs": [
+      "southeast",
+      "northeast",
+      "northwest"
+    ],
+    "pos": {
+      "Bora": [
+        1,
+        1
+      ],
+      "Elif": [
+        0,
+        2
+      ],
+      "Ceren": [
+        -1,
+        1
+      ],
+      "Ada": [
+        0,
+        0
+      ]
+    },
+    "a": "Bora",
+    "c": "Ada",
+    "answer_en": "northeast",
+    "answer_tr": "kuzeydoğu",
+    "text_tr": "Bora, Elif'in güneydoğusunda. Elif, Ceren'in kuzeydoğusunda. Ceren, Ada'nın kuzeybatısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Bora, Ada'ya göre hangi yönde?",
+    "text_en": "Bora is to the southeast of Elif. Elif is to the northeast of Ceren. Ceren is to the northwest of Ada. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Bora from Ada?",
+    "question_image": "In which direction is Bora from Ada?",
+    "question_image_tr": "Bora, Ada'ya göre hangi yönde?",
+    "image": "data\\images\\s052.png"
+  },
+  {
+    "id": "s053",
+    "names": [
+      "Elif",
+      "Kaan",
+      "Zeynep",
+      "Mert"
+    ],
+    "dirs": [
+      "northwest",
+      "northwest",
+      "northwest"
+    ],
+    "pos": {
+      "Elif": [
+        -3,
+        3
+      ],
+      "Kaan": [
+        -2,
+        2
+      ],
+      "Zeynep": [
+        -1,
+        1
+      ],
+      "Mert": [
+        0,
+        0
+      ]
+    },
+    "a": "Elif",
+    "c": "Mert",
+    "answer_en": "northwest",
+    "answer_tr": "kuzeybatı",
+    "text_tr": "Elif, Kaan'ın kuzeybatısında. Kaan, Zeynep'in kuzeybatısında. Zeynep, Mert'in kuzeybatısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Elif, Mert'e göre hangi yönde?",
+    "text_en": "Elif is to the northwest of Kaan. Kaan is to the northwest of Zeynep. Zeynep is to the northwest of Mert. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Elif from Mert?",
+    "question_image": "In which direction is Elif from Mert?",
+    "question_image_tr": "Elif, Mert'e göre hangi yönde?",
+    "image": "data\\images\\s053.png"
+  },
+  {
+    "id": "s054",
+    "names": [
+      "Ceren",
+      "Selin",
+      "Kaan",
+      "Elif"
+    ],
+    "dirs": [
+      "west",
+      "northwest",
+      "north"
+    ],
+    "pos": {
+      "Ceren": [
+        -2,
+        2
+      ],
+      "Selin": [
+        -1,
+        2
+      ],
+      "Kaan": [
+        0,
+        1
+      ],
+      "Elif": [
+        0,
+        0
+      ]
+    },
+    "a": "Ceren",
+    "c": "Elif",
+    "answer_en": "northwest",
+    "answer_tr": "kuzeybatı",
+    "text_tr": "Ceren, Selin'in batısında. Selin, Kaan'ın kuzeybatısında. Kaan, Elif'in kuzeyinde. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ceren, Elif'e göre hangi yönde?",
+    "text_en": "Ceren is to the west of Selin. Selin is to the northwest of Kaan. Kaan is to the north of Elif. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ceren from Elif?",
+    "question_image": "In which direction is Ceren from Elif?",
+    "question_image_tr": "Ceren, Elif'e göre hangi yönde?",
+    "image": "data\\images\\s054.png"
+  },
+  {
+    "id": "s055",
+    "names": [
+      "Ceren",
+      "Zeynep",
+      "Bora",
+      "Elif"
+    ],
+    "dirs": [
+      "northwest",
+      "north",
+      "northeast"
+    ],
+    "pos": {
+      "Ceren": [
+        0,
+        3
+      ],
+      "Zeynep": [
+        1,
+        2
+      ],
+      "Bora": [
+        1,
+        1
+      ],
+      "Elif": [
+        0,
+        0
+      ]
+    },
+    "a": "Ceren",
+    "c": "Elif",
+    "answer_en": "north",
+    "answer_tr": "kuzey",
+    "text_tr": "Ceren, Zeynep'in kuzeybatısında. Zeynep, Bora'nın kuzeyinde. Bora, Elif'in kuzeydoğusunda. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Ceren, Elif'e göre hangi yönde?",
+    "text_en": "Ceren is to the northwest of Zeynep. Zeynep is to the north of Bora. Bora is to the northeast of Elif. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Ceren from Elif?",
+    "question_image": "In which direction is Ceren from Elif?",
+    "question_image_tr": "Ceren, Elif'e göre hangi yönde?",
+    "image": "data\\images\\s055.png"
+  },
+  {
+    "id": "s056",
+    "names": [
+      "Selin",
+      "Ada",
+      "Emre",
+      "Bora"
+    ],
+    "dirs": [
+      "west",
+      "northeast",
+      "west"
+    ],
+    "pos": {
+      "Selin": [
+        -1,
+        1
+      ],
+      "Ada": [
+        0,
+        1
+      ],
+      "Emre": [
+        -1,
+        0
+      ],
+      "Bora": [
+        0,
+        0
+      ]
+    },
+    "a": "Selin",
+    "c": "Bora",
+    "answer_en": "northwest",
+    "answer_tr": "kuzeybatı",
+    "text_tr": "Selin, Ada'nın batısında. Ada, Emre'nin kuzeydoğusunda. Emre, Bora'nın batısında. Her ifade, iki kişinin ızgarada tam bir adım uzaklıkta olduğu anlamına gelir (çapraz adım da bir adımdır). Selin, Bora'ya göre hangi yönde?",
+    "text_en": "Selin is to the west of Ada. Ada is to the northeast of Emre. Emre is to the west of Bora. Each statement means the two people are exactly one step apart on a grid (a diagonal move counts as one step). In which direction is Selin from Bora?",
+    "question_image": "In which direction is Selin from Bora?",
+    "question_image_tr": "Selin, Bora'ya göre hangi yönde?",
+    "image": "data\\images\\s056.png"
+  }
+]
